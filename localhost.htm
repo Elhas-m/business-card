@@ -1,0 +1,57 @@
+
+<!-- saved from url=(0070)http://localhost:8000/17.%20Use%20the%20margin%26padding%20shorthands/ -->
+<html data-arp=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        
+    <link rel="stylesheet" href="./localhost_files/styles.css"></head>
+    <body>
+        <!-- mini side-lesson: adding a new class with a space -->
+        <div class="card">
+            <div class="container">
+                <img class="avatar cader" src="./localhost_files/me.jpg">
+                <div class="overlay">
+                    <div class="text">El-yass Hasnaoui</div>
+                </div>
+            </div>
+                
+            <div>
+                <h3 class="element">El-yass Hasnaoui</h3>
+                <p class="element">
+                    Frontend Developer
+                </p>
+                <h4 class="element">Errachidia, Morocco</h4>
+            </div>
+        </div>
+    <!-- Code injected by live-server -->
+<script type="text/javascript">
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function() {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					head.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					head.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function(msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			console.log('Live reload enabled.');
+		})();
+	}
+	// ]]>
+</script>
+
+
+</body></html>
